@@ -1,0 +1,21 @@
+{
+  "name": "okten-homeworks",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "next": "next dev --webpack",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}
