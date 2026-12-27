@@ -8,28 +8,18 @@
 
 | № | Розділ | ДЗ у LMS | Контрольні |
 | --- | --- | ---: | ---: |
-| 1 | [Вступ](Intro/README.md) | 0 | 0 |
-| 2 | [Середовище](Setup/README.md) | 0 | 0 |
 | 3 | [HTML та CSS](HTML%7CCSS/README.md) | 9 | 1 |
-| 4 | [Git](Git/README.md) | 0 | 0 |
-| 5 | [Git CLI](Git-CLI/README.md) | 0 | 0 |
 | 6 | [JavaScript](JavaScript/README.md) | 11 | 1 |
 | 7 | [TypeScript](TypeScript/README.md) | 1 | 0 |
 | 8 | [React](React/README.md) | 8 | 1 |
 | 9 | [Next.js](NextJS/README.md) | 3 | 1 |
 | 10 | [MySQL](MySQL/README.md) | 0 | 0 |
 | 11 | [MongoDB](MongoDB/README.md) | 0 | 0 |
-| 12 | [Docker](Docker/README.md) | 0 | 0 |
 | 13 | [Node.js · OLD](NodeJS-Old/README.md) | 11 | 1 |
-| 14 | [NestJS · OLD](NestJS-Old/README.md) | 0 | 0 |
 | 15 | [Node.js + NestJS · New](NodeJS-New/README.md) | 0 | 0 |
-| 16 | [Kubernetes](Kubernetes/README.md) | 0 | 0 |
-| 17 | [Scrum](Scrum/README.md) | 0 | 0 |
-| 18 | [English A1](English-A1/README.md) | 0 | 0 |
-| 19 | [English A2](English-A2/README.md) | 0 | 0 |
-| 20 | [Випускний проєкт](Final-Project/README.md) | 0 | 0 |
-| 21 | [AI](AI/README.md) | 0 | 0 |
-| 22 | [n8n](n8n/README.md) | 0 | 0 |
+
+У таблиці вказано кількість робіт з окремими сторінками здачі в LMS. Ще 15 домашніх завдань з матеріалів курсу зібрано в [MySQL](MySQL/practice/), [MongoDB](MongoDB/practice/) та [Node.js New](NodeJS-New/practice/).
+
 ## Як працювати
 
 - У кожному розділі є покажчик із посиланнями на уроки та стартові файли. Умови в LMS відкриваються після входу.
